@@ -1,35 +1,41 @@
-### Hello👋 My name is Iljoo in Seoul, Republic of Korea.<br/>
-<!--
-**mooniljoo/mooniljoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Iljoo 👋
 
-Here are some ideas to get you started:
+**Backend Engineer based in Seoul** — JVM (Kotlin · Java) · TypeScript · Swift
 
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build backend services on the JVM, and in my own time I turn small everyday frictions into tools I can actually use: a screen companion that keeps an eye on my AI coding sessions, a scraper for a site that has no API, a dashboard for numbers I kept checking by hand.
 
+[![Tech Blog](https://img.shields.io/badge/mooniljoo.tistory.com-000000?style=flat-square&logo=github&logoColor=white)](https://mooniljoo.tistory.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-oneweek-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oneweek/)
 
-[![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-000000?style=flat-square&logo=github&link=https://mooniljoo.tistory.com/)](https://mooniljoo.tistory.com/) [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/minsu-kim-336289160/)](https://www.linkedin.com/in/oneweek/)
+---
 
-- 💻 Junior WebDevelopers Interested in Web and Infrastructure
-- 💬 I think **great coordination** is my biggest strength.
-- 📝 I mainly use Python and Javascript, and I am interested in new skills.
-- 😄 I enjoy meeting good developers and talking about development.
-- 🌈 My dream is to develop a meaningful service that many people can use.
+## 🐾 Featured — SessionPet
 
-**Skills and Tools**  
+A macOS app that watches your AI coding sessions so you don't have to. A small pet stays in the corner of the screen and answers the two questions I ask all day: *is anything waiting for me?* and *what is still running?*
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redux/redux.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png"></code>
+- **Every session in one list** — Claude Code, the Claude app, Codex, Gemini CLI and Cursor sessions show up together with status, elapsed time and a tool badge. Clicking a row jumps to the terminal tab, window or app that session runs in.
+- **Status you can read from across the desk** — a pet that idles, works and waits along with your sessions; orange badge for sessions waiting on you, green for sessions still working, and a speech bubble naming the session that just started waiting.
+- **Usage at a glance** — 5-hour and weekly limits for Claude and Codex, read locally from their own logs, nothing sent anywhere.
+- **Make it yours** — 40–640 pt sizing, per-monitor placement memory up to 8 displays, bubble and badge styles, and a skin store with signed community skins.
 
+Swift (AppKit + SwiftUI), macOS 14+, no external Swift dependencies. The community store backend is a Cloudflare Worker in TypeScript.
 
-![My github stats](https://github-readme-stats.vercel.app/api?username=week-ends&show_icons=true&hide_border=true)
+[Repository](https://github.com/week-ends/session-pet) · [Releases](https://github.com/week-ends/session-pet-releases) · [GPL-3.0](https://github.com/week-ends/session-pet/blob/main/LICENSE)
+
+```bash
+curl -fsSL https://github.com/week-ends/session-pet-releases/releases/latest/download/install.sh | bash
+```
+
+---
+
+## 🛠 Tech
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+![Iljoo's GitHub stats](https://github-readme-stats.vercel.app/api?username=week-ends&show_icons=true&hide_border=true)
