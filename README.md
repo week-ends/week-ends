@@ -4,7 +4,7 @@
 
 I build backend services on the JVM, and in my own time I turn small everyday frictions into tools I can actually use: a screen companion that keeps an eye on my AI coding sessions, a scraper for a site that has no API, a dashboard for numbers I kept checking by hand.
 
-[![Tech Blog](https://img.shields.io/badge/mooniljoo.tistory.com-000000?style=flat-square&logo=github&logoColor=white)](https://mooniljoo.tistory.com/)
+[![Tech Blog](https://img.shields.io/badge/mooniljoo.tistory.com-000000?style=flat-square&logo=tistory&logoColor=white)](https://mooniljoo.tistory.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-oneweek-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oneweek/)
 
 ---
